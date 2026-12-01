@@ -1,0 +1,17 @@
+#gate{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:20px;background:var(--bg) radial-gradient(circle,rgba(226,80,142,.16) 2.4px,transparent 3px) 0 0/24px 24px;overflow:auto}
+#gate[hidden]{display:none}
+.gcard{position:relative;width:min(400px,100%);background:var(--paper);border:2px solid light-dark(#1d1a1c,#fff);border-radius:8px 24px 24px 8px;padding:40px 22px 0;box-shadow:0 4px 0 var(--line),0 14px 30px rgba(120,40,90,.14)}
+.gcard::before{content:"";position:absolute;left:12px;right:12px;top:-14px;height:30px;background:radial-gradient(6px 13px at 50% 50%,transparent 55%,light-dark(#1d1a1c,#fff) 62%,light-dark(#1d1a1c,#fff) 88%,transparent 95%) repeat-x 0 0/26px 30px}
+.gcard h1{font:400 44px/1 Shrikhand,serif;color:var(--pink);margin:0}
+.gcard h1 em{font-style:normal;color:var(--org)}
+.gcard p{margin:8px 0 14px;color:var(--soft)}
+.gcard label{display:block;margin:10px 0}
+.gcard label span{display:block;font-size:14px;font-weight:600;color:var(--soft);margin-bottom:4px}
+.gcard input{width:100%;border:2px solid var(--line);border-radius:12px;padding:11px;background:var(--card);font-size:16px;min-height:46px}
+.gcard .btn{width:100%;margin-top:12px}
+.gcard .sw{display:block;width:100%;margin:12px 0 0;border:0;background:none;color:var(--grn);font-weight:700;padding:8px}
+.gcard .err{color:#c2185b;font-weight:600;font-size:14px;min-height:20px;margin:8px 0 0}
+.gcard .checker{margin:22px -22px 0}
+#st{cursor:pointer}
+.acct{position:fixed;right:12px;top:58px;z-index:90;background:#2b1d2e;color:#fff;border-radius:16px;padding:12px 14px;font-size:14px;box-shadow:0 8px 20px rgba(0,0,0,.25);max-width:calc(100vw - 24px)}
+.acct button{margin-top:8px;border:0;border-radius:999px;background:var(--pink);color:#fff;font-weight:700;padding:7px 14px}
