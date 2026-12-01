@@ -430,7 +430,7 @@ function vHome(){const t=today(),hr=new Date().getHours(),g=hr<12?'Bom dia':hr<1
   const provas=ev.filter(e=>e.c==='prova'&&e.d&&e.d>=ti&&!e.done).slice(0,4);
   const gd=S.goals.filter(x=>x.done).length,cm=curMonth();
   return`<section class="hero"><div><p class="hi">${g}, Ana ✿</p><h1>Planner <em>2027</em></h1><p class="sub">${to>0?`faltam <b>${to}</b> dias pra 2027 — já dá pra começar a planejar`:`hoje é ${DOW[t.getDay()]}, ${t.getDate()} de ${MES[t.getMonth()]}`}</p></div>
-  <div><input class="frase" data-bind="frase" value="${esc(S.frase)}" placeholder="✎ sua frase de 2027 vai aqui" aria-label="Minha frase de 2027"></div></section>
+  ${S.frase?`<div><span class="ws" style="--c:#1d1a1c;--r:-2deg">${esc(S.frase)}</span></div>`:''}</section>
   ${qaBox('home')}
   <div class="grid">
    <div class="card"><span class="pilltitle" style="--c:#1d1a1c">To-do geral</span><p class="hint" style="color:var(--soft);margin:0 0 4px">urgente e sem data</p><ul class="list">${(S.geral||[]).map(x=>`<li class="it${x.done?' done':''}"><input type="checkbox" data-gc="${esc(x.id)}"${x.done?' checked':''} aria-label="Feito"><span class="it-t" style="cursor:default"><span>${esc(x.t)}</span></span><button class="xbtn" data-act="g-del" data-id="${esc(x.id)}" aria-label="Apagar">×</button></li>`).join('')}</ul><input class="add" data-gadd="1" placeholder="+ coisa urgente" enterkeyhint="done" aria-label="Adicionar no to-do geral"></div>
